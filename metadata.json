@@ -1,0 +1,5 @@
+{
+  "name": "ParkEase",
+  "description": "An application that helps drivers instantly understand confusing parking signs by analyzing text or photos. It provides clear, friendly answers about parking rules, times, and exceptions.",
+  "requestFramePermissions": ["camera"]
+}
